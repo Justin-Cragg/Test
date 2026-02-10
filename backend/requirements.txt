@@ -1,0 +1,30 @@
+django>=5.0.10,<5.1
+djangorestframework>=3.14.0
+django-allauth>=0.57.0
+django-cors-headers>=4.3.0
+django-ratelimit>=4.0.0
+pandas>=2.0.0
+openpyxl>=3.1.0
+openai>=1.0.0
+pytest-django>=4.5.0
+python-dotenv>=1.0.0
+dj-rest-auth[with_social]>=5.0.0
+celery>=5.3.0
+redis>=5.0.0
+django-celery-results>=2.5.0
+django-celery-beat>=2.5.0
+django-ratelimit-backend>=1.0.0
+dj-database-url>=2.1.0
+requests>=2.31.0
+
+# Structured logging
+python-json-logger>=2.0.7,<3.0.0
+# Production dependencies
+gunicorn>=21.2.0
+whitenoise>=6.6.0
+
+# Azure PostgreSQL (optional - for production database)
+psycopg2-binary>=2.9.9
+
+# Snowflake connector for data ingestion
+snowflake-connector-python>=3.0.0

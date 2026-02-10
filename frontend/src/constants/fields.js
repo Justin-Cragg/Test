@@ -1,0 +1,40 @@
+export const JOB_FIELDS = [
+    "Job_ID", "Job_Brief_Date", "Job_Close_Date", "Job_Status", "Job_Subject",
+    "Job_Is_Admin", "Job_Master_Job_ID", "Job_Main_Linked", "Job_Brief_Method",
+    "Job_Bookable_Research", "Job_Booking_Status", "Job_Booking_Made",
+    "Job_No_Booking_Reason", "Job_Billing_OSS_OLR_Group", "Job_Billing_OSS_OLR",
+    "Job_Operational_OSS_OLR", "Job_On_Call_Resolution", "Job_Dept", "Job_Group",
+    "Job_Type", "Job_Location_Country", "Job_Location_City", "Job_Vendor_Name",
+    "Job_Vendor_ID", "Vendor Type", "Job_Est_Booking_Value", "Job_Booking_Reference_No",
+    "Member_Scheme_ID", "Member_Scheme_Name", "Member_Scheme_Group", "Member_Group_Name",
+    "Member_ID", "Member_Name", "Member_Email", "Member_Created_Date", "Member_Gender",
+    "Member_Country_Of_Residence", "Member_Language", "Member_Primary_ID",
+    "Member_Reference_1", "Member_Reference_2", "Member_Reference_3",
+    "Member_Accounting_Code", "Allocated_Employee_Name", "Created_Employee_Name",
+    "Created_Employee_Office", "Created_Employee_Subteam", "Created_Employee_Region",
+    "Closed_Employee_Name", "Closed_Employee_Office", "Closed_Employee_Subteam",
+    "Closed_Employee_Region"
+];
+
+export const CONCIERGE_FIELDS = [
+    "SUMMARY ID", "CONCIERGE ITEM ID", "CONCIERGE ITEM SUBJECT", "CONCIERGE ITEM STATUS NAME",
+    "CONCIERGE ITEM CREATED TIME EST", "CONCIERGE ITEM CLOSED TIME EST", "BRIEF_METHOD_NAME",
+    "CONCIERGE ITEM CATEGORY", "CONCIERGE ITEM DEPARTMENT", "CONCIERGE ITEM LOCATION REFERENCE",
+    "CONCIERGE_ITEM_COUNTRY_REFERENCE", "Day, Month, Year of CONCIERGE ITEM EVENT TIME",
+    "CONCIERGE ITEM ON CALL RESOLUTION", "TASK ID", "TASK TYPE NAME", "TASK SUBJECT",
+    "TASK CREATED TIME EST", "TASK CLOSED TIME EST", "TASK STATUS NAME", "BUDGET",
+    "CI TASK ORDER", "IS BILLABLE", "IS PROACTIVE", "ALTERNATIVES", "MEMBER ID",
+    "Day, Month, Year of MEMBER DATE CREATED", "MEMBER REFERENCE 1", "MEMBER REFERENCE 2",
+    "MEMBER REFERENC _3", "MEMBER ACCOUNTING CODE", "SCHEME ID", "SCHEME NAME",
+    "SCHEME GROUPING", "SCHEME REGION", "SCHEME SUBREGION", "CI TASK ORDER",
+    "CI CREATED EMPLOYEE ID", "CI CREATED EMPLOYEE NAME", "CI CREATED EMPLOYEE REGION",
+    "CI CREATED EMPLOYEE SUBREGION", "CI CREATED EMPLOYEE TEAM", "CI CREATED EMPLOYEE SUBTEAM",
+    "CI_CREATED_EMPLOYEE_MANAGER", "CI CREATED EMPLOYEE OFFICE", "CI CREATED EMPLOYEE FINANCE CODE",
+    "CI ASSIGNED TIME EST", "CI ASSIGNED EMPLOYEE ID", "CI ASSIGNED EMPLOYEE NAME",
+    "CI ASSIGNED EMPLOYEE REGION", "CI ASSIGNED EMPLOYEE SUBREGION", "CI ASSIGNED EMPLOYEE TEAM",
+    "CI ASSIGNED EMPLOYEE SUBTEAM", "CI ASSIGNED EMPLOYEE OFFICE", "CI ASSIGNED EMPLOYEE FINANCE CODE",
+    "CI CLOSED EMPLOYEE ID", "CI CLOSED EMPLOYEE NAME", "CI CLOSED EMPLOYEE REGION",
+    "CI CLOSED EMPLOYEE SUBREGION", "CI CLOSED EMPLOYEE TEAM", "CI CLOSED EMPLOYEE SUBTEAM",
+    "CI_CLOSED_EMPLOYEE_MANAGER", "CI CLOSED EMPLOYEE OFFICE", "CI CLOSED EMPLOYEE FINANCE CODE",
+    "MEMBER_REQUESTED_AMENDMENT", "RPIN", "RPIN_NAME"
+];
